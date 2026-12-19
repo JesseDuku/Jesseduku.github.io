@@ -172,7 +172,9 @@ img { max-width: 100%; display: block; }
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .poster-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
-.poster-card img { width: 100%; display: block; }
+.poster-card img { width: 100%; height: auto; display: block; }
+.poster-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; align-items: start; }
+.poster-grid .poster-card { max-width: none; }
 .poster-cap { padding: 1rem 1.15rem; }
 .poster-cap strong { display: block; font-size: 0.98rem; font-weight: 600; line-height: 1.4; color: var(--text); }
 .poster-cap span { display: block; margin-top: 0.35rem; font-size: 0.84rem; color: var(--text-soft); }
@@ -372,7 +374,7 @@ html[data-theme="dark"] .feature.foodnet {
 .foodnet-legend .k-grain, .foodnet-legend .k-repl { width: 16px; height: 3px; border-radius: 3px; background: linear-gradient(to right, transparent, var(--k) 80%); --k: var(--fn-grain); }
 .foodnet-legend .k-repl { --k: var(--fn-repl); }
 .foodnet-legend .k-lost { width: 11px; height: 11px; border-radius: 50%; background: conic-gradient(color-mix(in srgb, var(--fn-ink) 34%, transparent) 0 64%, var(--fn-drought) 64% 100%); -webkit-mask: radial-gradient(circle, transparent 3.2px, #000 3.7px); mask: radial-gradient(circle, transparent 3.2px, #000 3.7px); }
-.feature.foodnet .foodnet-foot p { font-size: 0.76rem; line-height: 1.4; color: var(--text-soft); }
+.feature.foodnet .foodnet-foot p { font-size: 0.86rem; font-weight: 500; line-height: 1.4; }
 @media (max-width: 860px) {
     .foodnet-head { grid-template-columns: 1fr; gap: 22px; }
     .foodnet-try { text-align: left; }
